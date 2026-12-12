@@ -13,7 +13,7 @@ Planning/stub stage (not implemented yet).
 
 ## Intended package
 
-- Package name: `danielmabadeje/nativephp-mobile-reorderable`
+- Package name: `danielmabadje/nativephp-mobile-reorderable`
 - Plugin goal: provide a native-feeling reorderable list for NativePHP Mobile (EDGE)
 - Platforms: iOS (SwiftUI) + Android (Jetpack Compose)
 
