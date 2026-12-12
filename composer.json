@@ -1,21 +1,41 @@
 {
-  "name": "danielmabadje/nativephp-mobile-reorderable",
-  "description": "NativePHP Mobile plugin for hold-and-drag reorderable lists (planned).",
-  "type": "library",
+  "name": "danielmabadeje/nativephp-mobile-reorderable",
+  "description": "True native hold-and-drag reorderable lists for NativePHP Mobile.",
+  "type": "nativephp-plugin",
   "license": "MIT",
+  "authors": [
+    {
+      "name": "Daniel Mabadeje"
+    }
+  ],
   "require": {
-    "php": "^8.3"
+    "php": "^8.3",
+    "nativephp/mobile": "^4.5"
   },
   "autoload": {
     "psr-4": {
-      "DanielMabadje\\NativephpMobileReorderable\\": "src/"
+      "DanielMabadeje\\NativephpMobileReorderable\\": "src/"
     }
   },
   "extra": {
+    "laravel": {
+      "providers": [
+        "DanielMabadeje\\NativephpMobileReorderable\\ReorderableServiceProvider"
+      ]
+    },
     "nativephp": {
+      "manifest": "nativephp.json",
       "plugin": true
     }
   },
   "minimum-stability": "stable",
-  "prefer-stable": true
+  "prefer-stable": true,
+  "require-dev": {
+    "phpunit/phpunit": "^12.0"
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "DanielMabadeje\\NativephpMobileReorderable\\Tests\\": "tests/"
+    }
+  }
 }

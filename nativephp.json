@@ -1,0 +1,63 @@
+{
+  "namespace": "Reorderable",
+  "name": "danielmabadeje/nativephp-mobile-reorderable",
+  "version": "1.0.0",
+  "description": "True native hold-and-drag reorderable lists for NativePHP Mobile.",
+  "license": "MIT",
+  "platforms": [
+    "android",
+    "ios"
+  ],
+  "bridge_functions": [],
+  "android": {
+    "min_version": 33,
+    "permissions": [],
+    "repositories": [],
+    "dependencies": {
+      "implementation": []
+    },
+    "activities": [],
+    "services": [],
+    "receivers": [],
+    "providers": []
+  },
+  "ios": {
+    "min_version": "15.0",
+    "permissions": [],
+    "info_plist": {},
+    "dependencies": {
+      "swift_packages": [],
+      "pods": []
+    }
+  },
+  "events": [],
+  "components": [
+    {
+      "type": "reorder_list",
+      "element": "DanielMabadeje\\NativephpMobileReorderable\\Elements\\ReorderList",
+      "blade": "DanielMabadeje\\NativephpMobileReorderable\\Components\\ReorderList",
+      "android_renderer": "com.nativephp.plugins.reorderable.ui.ReorderListRenderer",
+      "ios_renderer": "NativeUIReorderListRenderer",
+      "element_events": [
+        "reorder"
+      ],
+      "self_closing": false
+    },
+    {
+      "type": "reorder_item",
+      "element": "DanielMabadeje\\NativephpMobileReorderable\\Elements\\ReorderItem",
+      "blade": "DanielMabadeje\\NativephpMobileReorderable\\Components\\ReorderItem",
+      "android_renderer": "com.nativephp.plugins.reorderable.ui.ReorderItemRenderer",
+      "ios_renderer": "NativeUIReorderItemRenderer",
+      "self_closing": false
+    },
+    {
+      "type": "reorder_handle",
+      "element": "DanielMabadeje\\NativephpMobileReorderable\\Elements\\ReorderHandle",
+      "blade": "DanielMabadeje\\NativephpMobileReorderable\\Components\\ReorderHandle",
+      "android_renderer": "com.nativephp.plugins.reorderable.ui.ReorderHandleRenderer",
+      "ios_renderer": "NativeUIReorderHandleRenderer",
+      "self_closing": false
+    }
+  ]
+}
